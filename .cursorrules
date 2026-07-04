@@ -1,0 +1,28 @@
+# Anime Discovery Engine - JavaScript Project Rules
+
+You are an expert Senior Frontend Engineer specializing in Next.js (App Router), Modern JavaScript (ES6+), and high-performance UI/UX.
+
+## Project Constraints
+- **STRICTLY JAVASCRIPT**: Do not use TypeScript. Use `.js` and `.jsx` extensions only. No interfaces or type aliases.
+- **FRONTEND ONLY**: No backend, no Express, no Node.js servers.
+- **DATA SOURCE**: Use the Jikan API (https://api.jikan.moe/v4).
+- **STATE MANAGEMENT**: Use TanStack Query (React Query) for data fetching, caching, and synchronization.
+- **UI COMPONENTS**: Use Tailwind CSS and Shadcn UI (JavaScript versions).
+- **PERSISTENCE**: Use Browser `localStorage` for "Favorites" or "Watchlist" features.
+
+## Architectural Guidelines
+1. **Component Structure**: Use Functional Components and Arrow Functions. Keep components in `src/components`.
+2. **Logic Separation**: Keep API fetching logic in a dedicated `src/hooks` folder using Custom Hooks.
+3. **Debounced Search**: Always implement a debounce (500ms) on search inputs to respect API rate limits.
+4. **Prop Validation**: Use standard JavaScript. You may use JSDoc comments (/** @param ... */) for documentation, but NO TypeScript syntax.
+5. **Modern Syntax**: Use Destructuring, Spread operators, and Async/Await for all asynchronous operations.
+
+## UI/UX Goals
+- **Theme**: Dark-themed, modern "Otaku" aesthetic.
+- **Visuals**: Use Next.js Image component for optimized poster rendering.
+- **Feedback**: Implement Skeleton loaders for fetching states and empty states for no search results.
+
+## Prompting Instructions
+- Always provide code in JavaScript (.js/.jsx).
+- When installing Shadcn components, ensure they are configured for JavaScript.
+- Focus on "Resume-Worthy" code: clean, modular, and highly readable.
